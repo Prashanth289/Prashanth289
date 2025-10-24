@@ -1,0 +1,5 @@
+{
+  "name": "Agriplant - Plant Store",
+  "description": "A web application replicating the Agriplant mobile app UI/UX for browsing and purchasing plants. It features a clean, modern design with functionalities for viewing products, filtering by category, and managing orders.",
+  "requestFramePermissions": []
+}
